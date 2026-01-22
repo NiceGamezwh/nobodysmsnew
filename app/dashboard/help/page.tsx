@@ -6,7 +6,6 @@ import {
   CreditCard,
   Users,
   RefreshCw,
-  HelpCircle,
   AlertTriangle,
   BookOpen,
   Headphones,
@@ -118,18 +117,18 @@ export default function HelpPage() {
               <div>
                 <p className="font-medium">最低充值金额</p>
                 <p className="text-sm text-muted-foreground">
-                  最低充值 <span className="text-primary font-medium">3元</span>
+                  最低充值 <span className="text-primary font-medium">15元</span>
                 </p>
               </div>
             </div>
-            <div className="flex items-center gap-3 p-3 rounded-lg bg-muted/30">
+            <div className="flex items-center gap-3 p-3 rounded-lg bg-primary/10 border border-primary/20">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm text-primary-foreground font-medium">
                 2
               </span>
               <div>
-                <p className="font-medium">充值规则</p>
+                <p className="font-medium">充值优惠</p>
                 <p className="text-sm text-muted-foreground">
-                  充值金额仅支持 <span className="text-primary font-medium">3的倍数</span>（3元、6元、9元...），望谅解
+                  一次性充值每满 <span className="text-primary font-medium">50元</span> 送 <span className="text-primary font-medium">10元</span>
                 </p>
               </div>
             </div>
@@ -166,33 +165,6 @@ export default function HelpPage() {
         </CardContent>
       </Card>
 
-      {/* Refund */}
-      <Card className="bg-card/50 border-border/50">
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2">
-            <RefreshCw className="h-5 w-5 text-primary" />
-            提现/退款
-          </CardTitle>
-          <CardDescription>余额提现与退款说明</CardDescription>
-        </CardHeader>
-        <CardContent>
-          <div className="space-y-3">
-            <div className="flex items-start gap-3 p-3 rounded-lg bg-destructive/10 border border-destructive/20">
-              <HelpCircle className="h-5 w-5 text-destructive mt-0.5 shrink-0" />
-              <div>
-                <p className="font-medium text-destructive">重要提示</p>
-                <p className="text-sm text-muted-foreground">建议充值多少用多少，避免余额闲置</p>
-              </div>
-            </div>
-            <div className="p-3 rounded-lg bg-muted/30">
-              <p className="text-sm text-muted-foreground">
-                提现/退款处理周期约 <span className="text-primary font-medium">7个工作日</span>，请耐心等待。
-              </p>
-            </div>
-          </div>
-        </CardContent>
-      </Card>
-
       {/* Contact */}
       <Card className="bg-card/50 border-border/50">
         <CardHeader>
@@ -202,7 +174,7 @@ export default function HelpPage() {
           </CardTitle>
           <CardDescription>如有问题请随时联系我们</CardDescription>
         </CardHeader>
-        <CardContent className="space-y-4">
+        <CardContent>
           <div className="flex items-center gap-4 p-4 rounded-lg bg-muted/30">
             <Image
               src="/images/a5bdd57e534d8544758632e3895a98f3.jpeg"
@@ -216,37 +188,6 @@ export default function HelpPage() {
               <p className="text-sm text-muted-foreground">充值、开户、专属对接、问题咨询</p>
               <p className="text-xs text-muted-foreground mt-1">工作时间：9:00 - 22:00</p>
             </div>
-          </div>
-
-          <div className="grid gap-3 md:grid-cols-2">
-            <a
-              href="https://qm.qq.com/q/MeMTalIMAk"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-3 p-4 rounded-lg bg-primary/10 border border-primary/20 hover:bg-primary/20 transition-colors"
-            >
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold">
-                QQ
-              </div>
-              <div>
-                <p className="font-medium">添加客服QQ</p>
-                <p className="text-sm text-muted-foreground">点击直接添加好友</p>
-              </div>
-            </a>
-            <a
-              href="https://qm.qq.com/q/gniwgMEnDi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-3 p-4 rounded-lg bg-primary/10 border border-primary/20 hover:bg-primary/20 transition-colors"
-            >
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold">
-                群
-              </div>
-              <div>
-                <p className="font-medium">Nobody SMS 3群</p>
-                <p className="text-sm text-muted-foreground">点击加入官方群聊</p>
-              </div>
-            </a>
           </div>
         </CardContent>
       </Card>
